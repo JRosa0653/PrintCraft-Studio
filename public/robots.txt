@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /?tab=account
+Disallow: /?tab=admin
+
+Sitemap: https://printcraftstudio.com/sitemap.xml
